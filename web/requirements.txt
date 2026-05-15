@@ -1,6 +1,6 @@
 ipdb
 django==2.2.24
-gunicorn==19.9.0
+gunicorn==22.0.0
 whitenoise[brotli]==5.3.0
 dj-database-url==0.5.0
 
